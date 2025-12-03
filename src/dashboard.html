@@ -1,0 +1,157 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="./style.css" rel="stylesheet">
+    <link rel="stylesheet" href="index.html">
+    <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+    <title>Sparkle</title>
+    <style>
+
+    </style>
+  </head>
+  <body class="bg-sky-50 mb-0">
+    <header class="header-container pt-2 pb-2">
+      <span class="text-2xl text-pink-600 shrink-0"><a href="dashboard.html">Sparkle</a></span>
+      <ul class="sm:flex sm:justify-center sm:items-center">
+        <li class="header-option hover:transition-all hover:duration-700"><a href="">Browse</a></li>
+        <li class="header-option hover:transition-all hover:duration-700"><a class=" sm:ml-20" href="message.html">Message</a></li>
+        <li class="header-option hover:transition-all hover:duration-700"><a class="sm:ml-20" href="">Media</a></li>
+      </ul>
+  
+    
+      <input type="checkbox" id="menu-toggle" class="hidden peer" aria-controls="mobile-menu" aria-expanded="false">  
+      <label for="menu-toggle" class="cursor-pointer select-none relative mr-2">
+        <img class="w-10 h-10 object-contain object-center rounded-full" src="img\Gemini_Generated_Image_bl183abl183abl18.png" alt="Profile-Picture">
+        <div class="sm:hidden text-[10px] rounded-full p-1 bg-pink-500 text-white absolute top-[-0.5em] right-0.5">20</div>
+      </label>
+
+      <nav id="mobile-menu" class="hidden peer-checked:block absolute top-14 right-0 w-48 bg-white rounded-md shadow-lg sm:hidden z-10">
+          <ul class="sm:hidden flex flex-col">
+              <li class="p-3 border-b border-gray-600"><a href="#" class=" hover:text-indigo-400 hover:transition-all hover:duration-700">Browse</a></li>
+              <li class="p-3 border-b border-gray-600 relative">
+                 <div class="sm:hidden text-[10px] rounded-full px-1.5 py-1 bg-pink-500 text-white absolute right-20">20</div>
+                <a href="message.html" class="hover:text-indigo-400 hover:transition-all hover:duration-700">Message</a>
+              </li>
+              <li class="p-3 border-b border-gray-600"><a href="#" class=" hover:text-indigo-400 hover:transition-all hover:duration-700">Media</a></li>
+              <li class="p-3 border-b border-gray-600"><a href="#" class="hover:text-indigo-400 hover:transition-all hover:duration-700">Settings</a></li>
+              <li class="p-3"><a href="index.html" class="hover:transition-all hover:duration-700 text-red-500 hover:text-red-300">Log Out</a></li>
+          </ul>
+      </nav>
+    </header>
+    <main class="pt-2 sm:px-25 px-2 pb-10 overflow-hidden">
+      <section class="relative mb-20">
+        <img class="sm:w-full sm:h-90 w-100 h-70 object-center object-cover peer" src="img\bballpleya.png" alt="cover-photo">
+        <p class="transition-all duration-700 text-[15px] text-white font-bold sm:mt-[-7em] mt-[-7em] sm:right-10 right-2 sm:w-80  w-60 opacity-0 peer-hover:opacity-100 absolute">I value genuine connection, easy conversation, and people who are passionate about something</p>
+        <div class="absolute mt-[-3rem] flex">
+          <img class="w-30 border-7 border-white rounded-full" src="img\Gemini_Generated_Image_bl183abl183abl18.png" alt="">
+          <button class="cursor-pointer border-2 focus:outline-none active:bg-black hover:bg-black/40 hover:text-white sm:translate-x-[50rem] sm:mt-15 translate-x-[7rem] mt-15 text-[15px] text-black h-10 px-2 rounded-md transition-all duration-700">Edit profile</button>
+        </div>
+      </section>
+      <section class="flex gap-20">
+        <section class="sm:border-gray-300 sm:border-2 sm:p-5 sm:bg-white/50 shadow-2xl rounded-lg">
+          <section class="relative pb-4">  
+            <p class="font-bold">Peter Henry</p>
+            <p class="text-[13px] text-gray-400">@PeterHenry</p>
+            <div class="flex items-center">
+              <div class="sm:w-90 text-[15px] p-2 mt-3 ">
+                <h3 class="font-bold">Key Info</h3>
+                <p>Age: 28</p>
+                <p>Location: USA</p>
+                <p>Looking for someone who is honest, and who doesn't mind a little adventure</p>
+              </div>
+            </div>
+            
+
+            <div>
+              <h3 class="font-bold">My Interests</h3>
+              <div class="grid grid-cols-2 sm:w-100 text-[15px] p-2 mt-3">
+                <div class="cursor-pointer sm:w-42 w-38 mr-2 mb-3 rounded-2xl flex items-center bg-blue-500 px-2 pt-1 pb-1.5 sm:w-35 w-30 ">
+                  <ion-icon class="sm:text-1xl text-white text-xl mr-1" name="book"></ion-icon>
+                  <p class="sm:text-1xl text-white text-xl">Poetry</p>
+                </div>
+                <div class="cursor-pointer sm:w-42 w-38 mr-2 mb-3 rounded-2xl flex items-center bg-yellow-500 px-2 pt-1 pb-1.5 sm:w-35 w-30 ">
+                  <ion-icon class="sm:text-1xl text-white text-xl mr-1" name="tv"></ion-icon>
+                  <p class="sm:text-1xl text-white text-xl">Movies</p>
+                </div>
+                <div class="cursor-pointer  mr-5 mb-3 rounded-2xl flex items-center bg-orange-500  px-2 pt-1 pb-1.5">
+                  <ion-icon class="sm:text-1xl text-white text-xl mr-1" name="musical-notes"></ion-icon>
+                  <p class="sm:text-1xl text-white text-xl">Music</p>
+                </div>
+                <div class="cursor-pointer mr-5 mb-3 rounded-2xl flex items-center bg-pink-500 px-2 pt-1 pb-1.5">
+                  <ion-icon class="sm:text-1xl text-white text-xl mr-1" name="airplane"></ion-icon>
+                  <p class="sm:text-1xl text-white text-xl">Travel</p>
+                </div>
+              </div>
+              <h3 class="font-bold">Media</h3>
+              <div class="flex gap-2">
+                <div class="group relative sm:w-50 sm:h-50 overflow-hidden rounded-lg shadow-xl">
+                  <img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" src="img\Gemini_Generated_Image_x0rypdx0rypdx0ry.png" alt="media">
+                  <div class="absolute inset-0 bg-black/60 text-white flex flex-col justify-center items-center  p-4  transition-all duration-500 ease-in-out  transform translate-y-full group-hover:translate-y-0">
+                    <div class="w-10 h-1 bg-pink-400 mb-2 transition-opacity duration-300"></div>
+                   <p class="text-sm text-center mt-1 transition-opacity duration-300 opacity-0 cursor-pointer group-hover:opacity-100">There's nothing quite like finding your balance🌊</p>
+                  </div>
+                </div>
+                <div class="group relative sm:w-50 sm:h-50 overflow-hidden rounded-lg shadow-xl">
+                  <img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" src="img\Gemini_Generated_Image_qcmismqcmismqcmi.png" alt="media">
+                  <div class="absolute inset-0 bg-black/60 text-white flex flex-col justify-center items-center  p-4  transition-all duration-500 ease-in-out  transform translate-y-full group-hover:translate-y-0">
+                    <div class="w-10 h-1 bg-pink-400 mb-2 transition-opacity duration-300"></div>
+                   <p class="text-sm text-center mt-1 transition-opacity duration-300 opacity-0 cursor-pointer group-hover:opacity-100">Where the mind goes quiet and the noise fades.</p>
+                  </div>
+                </div>
+              </div>
+              <button class="pink-button mt-2 sm:ml-89 ml-77 transition-all duration-700"><a href="media.html">More</a></button>
+            </div>
+          </section>
+        </section>
+        <section class="sm:contents hidden">
+          <div class="mt-10">
+            <h3 class="text-3xl font-bold mb-4">Personality You might <span class="text-pink-600">Adore</span></h3>
+            <div class="grid grid-cols-2 gap-4">
+              <div class="relative">
+                <div class="relative group active:fixed active:inset-0 active:items-center active:justify-center active:bg-black/50 active:backdrop-blur-sm active:z-50">
+                  <img class="transition-all duration-700 group-hover:shadow-amber-400 group-hover:shadow-lg sm:h-50 sm:w-80 rounded-md object-center object-cover active:translate-60 group-active:scale-150" src="img\Gemini_Generated_Image_g1t5tsg1t5tsg1t5.png" alt="">
+                  <div class="absolute top-50 right-20 text-white font-bold opacity-0 group-active:opacity-100">
+                    <p class="text-2xl mb-2">Chloe</p>
+                    <p class="text-[15px] mb-2">26</p>
+                    <p class="text-[15px] mb-2">I love good conversation, terrible puns, and people who can make me genuinely laugh</p>
+                    <p class="text-[15px] mb-2">I'm an idealist who loves the small things—finding the perfect vintage vinyl, watching <br>the rain, or hearing a perfectly timed joke. I believe chemistry starts with curiosity. <br> If you can debate whether pineapple belongs on pizza and actually listen <br>to the answer, we'll get along just fine.</p>
+                  </div>
+                </div>
+                <button title="Don't overthink it" class="pink-button absolute left-2 top-3 transition-all duration-700 z-20">Message</button>
+              </div>
+              <div class="relative">
+                <div class="relative group active:fixed active:inset-0 active:items-center active:justify-center active:bg-black/50 active:backdrop-blur-sm active:z-50">
+                  <img class="transition-all duration-700 group-hover:shadow-violet-600 group-hover:shadow-lg sm:h-50 sm:w-80 rounded-md object-center object-cover group-active:scale-150 group-active:translate-60" src="img\holly.png" alt="">
+                  <div class="absolute top-50 right-15 px-2 text-white font-bold opacity-0 group-active:opacity-100">
+                    <p class="text-2xl mb-2">Holly</p>
+                    <p class="text-[15px] mb-2">32</p>
+                    <p class="text-[15px] mb-2">I firmly believe life is best lived with a passport in your hand and <br> adrenaline in your veins.</p>
+                    <p class="text-[15px] mb-2">I'm looking for someone who doesn't mind trading a fancy dinner for a camping <br> stove and stars. Must be okay with spontaneous weekend road trips and occasionally <br> being woken up at 5 AM for a sunrise hike. Let's chase some horizons!</p>
+                  </div>
+                </div>
+                <button title="Go for it Peter!" class="pink-button absolute left-2 top-3 transition-all duration-700z-20">Message</button>
+              </div>
+              <div class="relative">
+                <div class="relative group active:fixed active:inset-0 active:items-center active:justify-center active:bg-black/50 active:backdrop-blur-sm active:z-50">
+                  <img class="transition-all duration-700 group-hover:shadow-rose-800 group-hover:shadow-lg sm:h-50 sm:w-80 rounded-md object-center object-cover group-active:scale-150 group-active:translate-60" src="img/maya.png" alt="">
+                  <div class="absolute top-50 right-15 px-2 text-white font-bold opacity-0 group-active:opacity-100">
+                    <p class="text-2xl mb-2">Maya</p>
+                    <p class="text-[15px] mb-2">34</p>
+                    <p class="text-[15px] mb-2">I have a dry sense of humor and appreciate a quick wit.</p>
+                    <p class="text-[15px] mb-2">My passions include collecting wine (and drinking it!), <br>exploring new local restaurants, and debating current events over a fancy cocktail. <br>I'm looking for a partner who is confident, established in his own life, and understands <br>that 'busy' doesn't mean 'unavailable'.</p>
+                  </div>
+                </div>
+                <button title="Shoot your shot?" class="pink-button absolute left-2 top-3 transition-all duration-700 z-20">Message</button>
+              </div>
+              <div>
+                <h3 class="translate-15 font-bold hover:text-pink-500 transition-all duration-700"><a href="browse.html">Browse profiles</a></h3>
+              </div>
+            </div>
+          </div>
+        </section>
+      </section>
+    </main>  
+  </body>
+</html>

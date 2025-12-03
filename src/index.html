@@ -1,0 +1,499 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="./style.css" rel="stylesheet">
+    <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+    <title>Sparkle</title>
+    <style>
+      .fade-in {
+	        -webkit-animation: fade-in 1.2s ease-in-out both;
+	        animation: fade-in 1.2s ease-in-out both;
+        }
+        @-webkit-keyframes fade-in {
+          0% {
+            opacity: 0;
+          }
+          100% {
+            opacity: 1;
+          }
+        }
+        @keyframes fade-in {
+          0% {
+            opacity: 0;
+          }
+          100% {
+            opacity: 1;
+          }
+        }
+
+        .bounce-button{
+          -webkit-animation: bounce-in-top 1.1s linear .3s both;
+                  animation: bounce-in-top 1.1s linear .3s both;
+        }
+        @-webkit-keyframes bounce-in-top {
+          0% {
+            -webkit-transform: translateY(-500px);
+                    transform: translateY(-500px);
+            -webkit-animation-timing-function: ease-in;
+                    animation-timing-function: ease-in;
+            opacity: 0;
+          }
+          38% {
+            -webkit-transform: translateY(0);
+                    transform: translateY(0);
+            -webkit-animation-timing-function: ease-out;
+                    animation-timing-function: ease-out;
+            opacity: 1;
+          }
+          55% {
+            -webkit-transform: translateY(-65px);
+                    transform: translateY(-65px);
+            -webkit-animation-timing-function: ease-in;
+                    animation-timing-function: ease-in;
+          }
+          72% {
+            -webkit-transform: translateY(0);
+                    transform: translateY(0);
+            -webkit-animation-timing-function: ease-out;
+                    animation-timing-function: ease-out;
+          }
+          81% {
+            -webkit-transform: translateY(-28px);
+                    transform: translateY(-28px);
+            -webkit-animation-timing-function: ease-in;
+                    animation-timing-function: ease-in;
+          }
+          90% {
+            -webkit-transform: translateY(0);
+                    transform: translateY(0);
+            -webkit-animation-timing-function: ease-out;
+                    animation-timing-function: ease-out;
+          }
+          95% {
+            -webkit-transform: translateY(-8px);
+                    transform: translateY(-8px);
+            -webkit-animation-timing-function: ease-in;
+                    animation-timing-function: ease-in;
+          }
+          100% {
+            -webkit-transform: translateY(0);
+                    transform: translateY(0);
+            -webkit-animation-timing-function: ease-out;
+                    animation-timing-function: ease-out;
+          }
+        }
+        @keyframes bounce-in-top {
+          0% {
+            -webkit-transform: translateY(-500px);
+                    transform: translateY(-500px);
+            -webkit-animation-timing-function: ease-in;
+                    animation-timing-function: ease-in;
+            opacity: 0;
+          }
+          38% {
+            -webkit-transform: translateY(0);
+                    transform: translateY(0);
+            -webkit-animation-timing-function: ease-out;
+                    animation-timing-function: ease-out;
+            opacity: 1;
+          }
+          55% {
+            -webkit-transform: translateY(-65px);
+                    transform: translateY(-65px);
+            -webkit-animation-timing-function: ease-in;
+                    animation-timing-function: ease-in;
+          }
+          72% {
+            -webkit-transform: translateY(0);
+                    transform: translateY(0);
+            -webkit-animation-timing-function: ease-out;
+                    animation-timing-function: ease-out;
+          }
+          81% {
+            -webkit-transform: translateY(-28px);
+                    transform: translateY(-28px);
+            -webkit-animation-timing-function: ease-in;
+                    animation-timing-function: ease-in;
+          }
+          90% {
+            -webkit-transform: translateY(0);
+                    transform: translateY(0);
+            -webkit-animation-timing-function: ease-out;
+                    animation-timing-function: ease-out;
+          }
+          95% {
+            -webkit-transform: translateY(-8px);
+                    transform: translateY(-8px);
+            -webkit-animation-timing-function: ease-in;
+                    animation-timing-function: ease-in;
+          }
+          100% {
+            -webkit-transform: translateY(0);
+                    transform: translateY(0);
+            -webkit-animation-timing-function: ease-out;
+                    animation-timing-function: ease-out;
+          }
+        }
+
+        .button-shake {
+          -webkit-animation: shake-horizontal 0.8s cubic-bezier(0.455, 0.030, 0.515, 0.955) 5s both;
+                  animation: shake-horizontal 0.8s cubic-bezier(0.455, 0.030, 0.515, 0.955) 5s both;
+        }
+        @-webkit-keyframes shake-horizontal {
+        0%,
+        100% {
+          -webkit-transform: translateX(0);
+                  transform: translateX(0);
+        }
+        10%,
+        30%,
+        50%,
+        70% {
+          -webkit-transform: translateX(-10px);
+                  transform: translateX(-10px);
+        }
+        20%,
+        40%,
+        60% {
+          -webkit-transform: translateX(10px);
+                  transform: translateX(10px);
+        }
+        80% {
+          -webkit-transform: translateX(8px);
+                  transform: translateX(8px);
+        }
+        90% {
+          -webkit-transform: translateX(-8px);
+                  transform: translateX(-8px);
+        }
+      }
+      @keyframes shake-horizontal {
+        0%,
+        100% {
+          -webkit-transform: translateX(0);
+                  transform: translateX(0);
+        }
+        10%,
+        30%,
+        50%,
+        70% {
+          -webkit-transform: translateX(-10px);
+                  transform: translateX(-10px);
+        }
+        20%,
+        40%,
+        60% {
+          -webkit-transform: translateX(10px);
+                  transform: translateX(10px);
+        }
+        80% {
+          -webkit-transform: translateX(8px);
+                  transform: translateX(8px);
+        }
+        90% {
+          -webkit-transform: translateX(-8px);
+                  transform: translateX(-8px);
+        }
+      }
+
+      .text-focus-in {
+      -webkit-animation: focus-in-expand 0.8s cubic-bezier(0.250, 0.460, 0.450, 0.940) 4.5s both;
+              animation: focus-in-expand 0.8s cubic-bezier(0.250, 0.460, 0.450, 0.940) 4.5s both;
+      }
+      @-webkit-keyframes focus-in-expand {
+        0% {
+          letter-spacing: -0.5em;
+          -webkit-filter: blur(12px);
+                  filter: blur(12px);
+          opacity: 0;
+        }
+        100% {
+          -webkit-filter: blur(0px);
+                  filter: blur(0px);
+          opacity: 1;
+        }
+      }
+      @keyframes focus-in-expand {
+        0% {
+          letter-spacing: -0.5em;
+          -webkit-filter: blur(12px);
+                  filter: blur(12px);
+          opacity: 0;
+        }
+        100% {
+          -webkit-filter: blur(0px);
+                  filter: blur(0px);
+          opacity: 1;
+        }
+      }
+      .text-fade-in {
+        -webkit-animation: fade-in-left 0.6s cubic-bezier(0.390, 0.575, 0.565, 1.000) 4s both;
+                animation: fade-in-left 0.6s cubic-bezier(0.390, 0.575, 0.565, 1.000) 4s both;
+      }
+      @-webkit-keyframes fade-in-left {
+        0% {
+          -webkit-transform: translateX(-50px);
+                  transform: translateX(-50px);
+          opacity: 0;
+        }
+        100% {
+          -webkit-transform: translateX(0);
+                  transform: translateX(0);
+          opacity: 1;
+        }
+      }
+      @keyframes fade-in-left {
+        0% {
+          -webkit-transform: translateX(-50px);
+                  transform: translateX(-50px);
+          opacity: 0;
+        }
+        100% {
+          -webkit-transform: translateX(0);
+                  transform: translateX(0);
+          opacity: 1;
+        }
+      }
+      .slide-in-left {
+        -webkit-animation: slide-in-elliptic-left-fwd 0.7s cubic-bezier(0.250, 0.460, 0.450, 0.940) 1.5s both;
+                animation: slide-in-elliptic-left-fwd 0.7s cubic-bezier(0.250, 0.460, 0.450, 0.940) 1.5s both;
+      }
+      @-webkit-keyframes slide-in-elliptic-left-fwd {
+        0% {
+          -webkit-transform: translateX(-800px) rotateY(30deg) scale(0);
+                  transform: translateX(-800px) rotateY(30deg) scale(0);
+          -webkit-transform-origin: -100% 50%;
+                  transform-origin: -100% 50%;
+          opacity: 0;
+        }
+        100% {
+          -webkit-transform: translateX(0) rotateY(0) scale(1);
+                  transform: translateX(0) rotateY(0) scale(1);
+          -webkit-transform-origin: 1800px 50%;
+                  transform-origin: 1800px 50%;
+          opacity: 1;
+        }
+      }
+      @keyframes slide-in-elliptic-left-fwd {
+        0% {
+          -webkit-transform: translateX(-800px) rotateY(30deg) scale(0);
+                  transform: translateX(-800px) rotateY(30deg) scale(0);
+          -webkit-transform-origin: -100% 50%;
+                  transform-origin: -100% 50%;
+          opacity: 0;
+        }
+        100% {
+          -webkit-transform: translateX(0) rotateY(0) scale(1);
+                  transform: translateX(0) rotateY(0) scale(1);
+          -webkit-transform-origin: 1800px 50%;
+                  transform-origin: 1800px 50%;
+          opacity: 1;
+        }
+      }
+      .slide-in-top {
+        -webkit-animation: slide-in-elliptic-top-fwd 0.7s cubic-bezier(0.250, 0.460, 0.450, 0.940) 2s both;
+                animation: slide-in-elliptic-top-fwd 0.7s cubic-bezier(0.250, 0.460, 0.450, 0.940) 2s both;
+      }
+
+        @-webkit-keyframes slide-in-elliptic-top-fwd {
+          0% {
+            -webkit-transform: translateY(-600px) rotateX(-30deg) scale(0);
+                    transform: translateY(-600px) rotateX(-30deg) scale(0);
+            -webkit-transform-origin: 50% 100%;
+                    transform-origin: 50% 100%;
+            opacity: 0;
+          }
+          100% {
+            -webkit-transform: translateY(0) rotateX(0) scale(1);
+                    transform: translateY(0) rotateX(0) scale(1);
+            -webkit-transform-origin: 50% 1400px;
+                    transform-origin: 50% 1400px;
+            opacity: 1;
+          }
+          }
+          @keyframes slide-in-elliptic-top-fwd {
+          0% {
+            -webkit-transform: translateY(-600px) rotateX(-30deg) scale(0);
+                    transform: translateY(-600px) rotateX(-30deg) scale(0);
+            -webkit-transform-origin: 50% 100%;
+                    transform-origin: 50% 100%;
+            opacity: 0;
+          }
+          100% {
+            -webkit-transform: translateY(0) rotateX(0) scale(1);
+                    transform: translateY(0) rotateX(0) scale(1);
+            -webkit-transform-origin: 50% 1400px;
+                    transform-origin: 50% 1400px;
+            opacity: 1;
+          }
+        }
+        .slide-in-bottom {
+        -webkit-animation: slide-in-elliptic-bottom-fwd 0.7s cubic-bezier(0.250, 0.460, 0.450, 0.940) 2.5s both;
+                animation: slide-in-elliptic-bottom-fwd 0.7s cubic-bezier(0.250, 0.460, 0.450, 0.940) 2.5s both;
+        }
+        @-webkit-keyframes slide-in-elliptic-bottom-fwd {
+          0% {
+            -webkit-transform: translateY(600px) rotateX(30deg) scale(0);
+                    transform: translateY(600px) rotateX(30deg) scale(0);
+            -webkit-transform-origin: 50% 100%;
+                    transform-origin: 50% 100%;
+            opacity: 0;
+          }
+          100% {
+            -webkit-transform: translateY(0) rotateX(0) scale(1);
+                    transform: translateY(0) rotateX(0) scale(1);
+            -webkit-transform-origin: 50% -1400px;
+                    transform-origin: 50% -1400px;
+            opacity: 1;
+          }
+        }
+        @keyframes slide-in-elliptic-bottom-fwd {
+          0% {
+            -webkit-transform: translateY(600px) rotateX(30deg) scale(0);
+                    transform: translateY(600px) rotateX(30deg) scale(0);
+            -webkit-transform-origin: 50% 100%;
+                    transform-origin: 50% 100%;
+            opacity: 0;
+          }
+          100% {
+            -webkit-transform: translateY(0) rotateX(0) scale(1);
+                    transform: translateY(0) rotateX(0) scale(1);
+            -webkit-transform-origin: 50% -1400px;
+                    transform-origin: 50% -1400px;
+            opacity: 1;
+          }
+        }
+        #signup:target{
+            display:flex;
+          }
+        #login:target{
+            display:flex;
+          }
+    </style>
+  </head>
+  <body class="p-0 m-0 bg-sky-50 font-sans overflow-hidden fade-in ">
+    <header class="header-container pt-2 pb-2">
+      <span class="text-2xl text-pink-600 mr-10 flex-shrink-0">Sparkle</span>
+      <ul class="flex sm:justify-center items-center flex-1 min-w-o">
+        <li class="sm:mr-10 hover:text-pink-600 sm:text-base text-[13px] transition-all duration-700"><a href="#">How it works</a></li>
+        <li class="header-option transition-all duration-700"><a class="mr-10" href="#">Success stories</a></li>
+        <li class="header-option transition-all duration-700"><a class="sm:mr-10" href="#">Membership</a></li>
+        <li class="header-option transition-all duration-700"><a href="#">Help</a></li>
+      </ul>
+      <div class="flex items-center ">
+        <button class="bounce-button login"><a href="#login">Log in</a></button>
+        <button class="bounce-button pink-button "><a href="#signup">Sign up</a></button>
+      </div>
+    </header>
+
+    <main class="pt-2 sm:px-25 sm:pr-0 px-2">
+      <section class="flex relative">
+        <div class="sm:translate-y-[10rem] translate-y-[8rem] absolute z-1">
+          <p class="text-focus-in find-your-person">Find Your<br><span class=" text-pink-600 font-normal">*Radiance.</span></p>
+          <p class="text-fade-in find-your-person">Find Your Person.</p>
+          <p class="text-fade-in mt-2 text-[13px] sm:mt-6 sm:text-2xl">Meaningful connections await.Discover Profiles tailored <br> for your unique journey</p>
+          <button class="button-shake pink-button sm:text-2xl pt-1 pb-1.5 px-2 text-[16] sm:mt-8 mt-6"><a href="#signup">Start Your Sparkle</a></button>
+          <p class="text-fade-in sm:mt-4 sm:text-[15px] text-[12px] mt-2 ">Already a member? <a class="hover:text-pink-600 transition-all duration-700" href="#login">Log in</a></p>
+        </div>
+        <div class="w-full h-dvh relative overflow-hidden">
+          <img class="slide-in-left first-couple" src="img\sparkle-imgi.png" alt="">
+          <img class="slide-in-top second-couple" src="img\sparkle-img-ii.png" alt="">
+          <img class="slide-in-bottom third-couple" src="img\sparkle-img-iii.png" alt="">
+          <img class="fourth-couple" src="img/sparkle-img-iv.png" alt="">
+          <img class="fifth-couple" src="img\sparkle-img-v.png" alt="">
+        </div>
+      </section>
+
+      <section class="absolute flex-1 min-w-o top-102 sm:top-0">
+        <img class="sm:opacity-0 opacity-100  w-dvw" src="img\sparkle-images.png" alt="...">
+        <section class="sm:mt-[-12rem] mt-15 grid justify-center items-center">
+          <img class="sm:w-13 w-20" src="img/icons.png" alt="">
+          <p class="mt-2 text-gray-500 sm:ml-[-2rem] ml-[-1.5rem]">Real Connections</p>
+        </section>
+      </section>
+
+      <section id="signup" class="hidden fixed px-3 inset-0 items-center justify-center bg-black/50 backdrop-blur-sm z-50">
+        <div class="bg-white pr-5 rounded-tl-sm rounded-br-sm rounded-tr-[30%] rounded-bl-[20%] shadow-xl sm:w-100 p-6 relative">
+            <a class="absolute top-3 right text-gray-400 hover:text-gray-600 text-2xl leading-none" href="#">&times</a>
+            <form class="mt-5" action="">
+                <p class="font-extrabold text-2xl text-center mb-3 text-pink-500">Sign up</p>
+                <input class="signup-input" type="text" placeholder="Full name">
+                <input class="signup-input" type="text" placeholder="Username">
+                <input class="signup-input" type="email" placeholder="Email" requiredpattern="@example.com">
+                <div class="flex mb-5">
+                  <p class="px-2 text-gray-400">Age</p>
+                  <select>
+                    <option value="">18</option>
+                    <option value="">19</option>
+                    <option value="">20</option>
+                    <option value="">21</option>
+                    <option value="">22</option>
+                    <option value="">23</option>
+                    <option value="">24</option>
+                    <option value="">25</option>
+                    <option value="">26</option>
+                    <option value="">27</option>
+                    <option value="">28</option>
+                    <option value="">29</option>
+                    <option value="">30</option>
+                    <option value="">31</option>
+                    <option value="">32</option>
+                    <option value="">33</option>
+                    <option value="">34</option>
+                    <option value="">35</option>
+                    <option value="">36</option>
+                    <option value="">37</option>
+                    <option value="">38</option>
+                    <option value="">39</option>
+                    <option value="">40</option>
+                    <option value="">41</option>
+                    <option value="">42</option>
+                    <option value="">43</option>
+                    <option value="">44</option>
+                    <option value="">above 50</option>
+                  </select>
+                </div>
+               
+                <div class="flex mb-8">
+                    <p class="px-2 text-gray-400">Country</p>
+                    <select name="" id="">
+                        <option value="">USA</option>
+                        <option value="">South Africa</option>
+                        <option value="">UK</option>
+                        <option value="">Nigeria</option>
+                        <option value="">UAE</option>
+                    </select>
+                </div>
+
+                <div class="flex mb-8">
+                    <p class="px-2 text-gray-400">Gender</p>
+                    <select name="" id="">
+                        <option value="">Male</option>
+                        <option value="">Female</option>
+                    </select>
+                </div>
+                <input class="signup-input" type="password" placeholder="Password">
+                <input class="signup-input" type="password" placeholder="Confirm password">
+                <button type="submit" class="bounce-button sm:translate-x-35  translate-x-30 pink-button transition-all duration-700"><a href="onboarding.html">Sign up</a></button>
+                <p class="text-fade-in  translate-x-22 sm:mt-4 sm:text-[15px] text-[12px] mt-5 ">Already a member? <a class="hover:text-pink-600 transition-all duration-700" href="#login">Log in</a></p>
+            </form>
+        </div>
+      </section>
+
+      <section id="login" class="hidden fixed px-3 inset-0 items-center justify-center bg-black/50 backdrop-blur-sm z-50">
+        <div class="bg-white pr-5 rounded-tr-[30%] rounded-bl-[20%] shadow-xl sm:w-100 p-6 relative">
+            <a class="absolute top-3 right text-gray-400 hover:text-gray-600 text-2xl leading-none" href="#">&times</a>
+            <form class="mt-5" action="">
+                <p class="font-extrabold text-2xl text-center mb-3 text-pink-500">Login</p>
+                <input class="signup-input" type="text" placeholder="Username">
+                <input class="signup-input" type="password" placeholder="Password">
+                <button type="submit" class="bounce-button mt-5 sm:translate-x-38  translate-x-33 pink-button transition-all duration-700"><a href="dashboard.html">Login</a></button>
+                <p class="text-fade-in translate-x-20 sm:mt-4 sm:text-[15px] text-[12px] mt-4 ">Don't have an account? <a class="hover:text-pink-600 transition-all duration-700" href="#signup">Sign up</a></p>
+            </form>
+        </div>
+      </section>
+    </main>
+  </body>
+</html

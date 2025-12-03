@@ -1,0 +1,43 @@
+@import "tailwindcss";
+
+@layer components {
+  .pink-button{
+    @apply cursor-pointer bg-pink-600 text-white text-base rounded-xl px-2 pb-1 focus:ring focus:ring-pink-200 focus:outline-none active:bg-pink-400 hover:bg-pink-700 transition-all duration-700
+  }
+  .logo{
+    @apply h-25 object-contain object-center
+  }
+  .header-option{
+    @apply hover:text-pink-600 sm:contents hidden
+  }
+  .login{
+    @apply mr-2 text-base border-2 px-2 pb-1 rounded-xl focus:outline-none active:bg-black hover:bg-black/40 hover:text-white transition-all duration-700
+  }
+  .back{
+    @apply mr-2 sm:text-xl text-base border-2 px-2 pb-1 rounded-xl focus:outline-none active:bg-black hover:bg-black/40 hover:text-white
+  }
+  .header-container{
+    @apply z-50 sm:px-25 px-2 py-2 fixed bg-white w-dvw top-0 right-0 left-0 flex justify-between items-center
+  }
+  .find-your-person{
+    @apply sm:text-5xl font-semibold text-4xl
+  }
+  .first-couple{
+    @apply sm:w-100 sm:h-100 w-50 h-45 sm:left-100 sm:top-[-5rem] top-[.1rem] left-35 object-contain object-center absolute
+  }
+  .second-couple{
+    @apply sm:w-100 sm:h-100 w-50 h-45 sm:left-120 sm:translate-y-[-8.5rem] sm:translate-x-50 translate-x-68 translate-y-[-1.5em] object-contain object-center absolute
+  }
+  .third-couple{
+    @apply sm:w-100 sm:h-100 w-50 h-25 sm:left-120 sm:translate-x-40 sm:translate-y-39 translate-x-60 translate-y-35 object-contain object-center absolute
+  }
+  .fourth-couple{
+    @apply sm:w-100 sm:h-45 sm:left-100 sm:translate-x-117 sm:translate-y-[23rem] sm:opacity-100 opacity-0 object-contain object-center absolute
+  }
+  .fifth-couple{
+    @apply sm:w-110 sm:h-110 absolute sm:top-[-5rem] sm:right-[-11em] sm:rotate-6 sm:opacity-100 opacity-0
+  }
+  .signup-input{
+    @apply sm:w-86 w-80 border-gray-500 rounded-b-sm px-2 mb-3 py-2 caret-pink-600 
+  }
+}

@@ -1,0 +1,207 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="./style.css" rel="stylesheet">
+    <link rel="stylesheet" href="index.html">
+    <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+    <title>Sparkle</title>
+    <style>
+       #login:target{
+        display:flex
+      }
+      .slide-in-left {
+        -webkit-animation: slide-in-left 0.5s cubic-bezier(0.250, 0.460, 0.450, 0.940) both;
+                animation: slide-in-left 0.5s cubic-bezier(0.250, 0.460, 0.450, 0.940) both;
+      }
+      @-webkit-keyframes slide-in-left {
+        0% {
+          -webkit-transform: translateX(-1000px);
+                  transform: translateX(-1000px);
+          opacity: 0;
+        }
+        100% {
+          -webkit-transform: translateX(0);
+                  transform: translateX(0);
+          opacity: 1;
+        }
+      }
+      @keyframes slide-in-left {
+        0% {
+          -webkit-transform: translateX(-1000px);
+                  transform: translateX(-1000px);
+          opacity: 0;
+        }
+        100% {
+          -webkit-transform: translateX(0);
+                  transform: translateX(0);
+          opacity: 1;
+        }
+      }
+      .heading-animation {
+        -webkit-animation: heading-animation 1s cubic-bezier(0.215, 0.610, 0.355, 1.000) both;
+                animation: heading-animation 1s cubic-bezier(0.215, 0.610, 0.355, 1.000) both;
+      }
+      @-webkit-keyframes heading-animation {
+      0% {
+        letter-spacing: 1em;
+        -webkit-transform: translateZ(400px) translateY(-300px);
+                transform: translateZ(400px) translateY(-300px);
+        opacity: 0;
+      }
+      40% {
+        opacity: 0.6;
+      }
+      100% {
+        -webkit-transform: translateZ(0) translateY(0);
+                transform: translateZ(0) translateY(0);
+        opacity: 1;
+      }
+    }
+    @keyframes heading-animation {
+      0% {
+        letter-spacing: 1em;
+        -webkit-transform: translateZ(400px) translateY(-300px);
+                transform: translateZ(400px) translateY(-300px);
+        opacity: 0;
+      }
+      40% {
+        opacity: 0.6;
+      }
+      100% {
+        -webkit-transform: translateZ(0) translateY(0);
+                transform: translateZ(0) translateY(0);
+        opacity: 1;
+      }
+    }
+
+    </style>
+  </head>
+  <body class="bg-sky-50 sm:overflow-hidden">
+    <header class="header-container pt-2 pb-2">
+      <span class="text-2xl text-pink-600 mr-10 flex-shrink-0">Sparkle</span>
+      <div class="ml-[-2em]">
+        <p class="ml-[-2em] text-[10px]">Step 2 of 3: Interests</p>
+        <div class="w-20 border-gray-200 border-1 bg-gray-200 rounded-md ">
+          <div class="w-[75%] ml-[-2em] h-2 bg-linear-to-r from-pink-400 to-pink-500 to-pink-600 rounded-l-full rounded-r-full"></div>
+        </div>
+      </div>
+      <a class="mr-2 sm:text-xl text-base border-2 px-2 pb-1 rounded-xl focus:outline-none active:bg-black hover:bg-black/40 hover:text-white transition-all duration-700" href="index.html">&larr;</a>
+    </header>
+
+    <main class="pt-2 sm:px-25 sm:pr-0 px-2 pb-10">
+      <section class="flex relative">
+        <div class="w-full h-dvh absolute opacity-20 overflow-hidden">
+          <img class="first-couple" src="img\sparkle-imgi.png" alt="">
+          <img class="second-couple" src="img\sparkle-img-ii.png" alt="">
+          <img class="third-couple" src="img\sparkle-img-iii.png" alt="">
+          <img class="fourth-couple" src="img/sparkle-img-iv.png" alt="">
+          <img class="fifth-couple" src="img\sparkle-img-v.png" alt="">
+        </div>
+      </section>
+      <section class="sm:flex relative overflow-hidden">
+        <div class="mt-25">
+          <p class="font-extrabold heading-animation sm:text-6xl text-4xl">What makes you,<br>you*?</p>
+          <p class="font-bold sm:text-3xl sm:mt-10 text-2xl mt-10">Your Interests</p>
+
+          <div class="slide-in-left grid sm:grid-cols-3 grid-cols-2 mt-5">
+            <button class="cursor-pointer hover:bg-pink-700 mr-5 mb-3 rounded-2xl flex items-center bg-pink-500 px-2 pt-1 pb-1.5 transition-all duration-700">
+              <ion-icon class="sm:text-1xl text-white text-xl mr-1" name="airplane"></ion-icon>
+              <p class="sm:text-1xl text-white text-xl">Travel</p>
+            </button>
+            <button class="cursor-pointer hover:bg-pink-700 mr-5 mb-3 rounded-2xl flex items-center bg-pink-500 px-2 pt-1 pb-1.5 transition-all duration-700">
+              <ion-icon class="sm:text-1xl text-white text-xl mr-1" name="camera"></ion-icon>
+              <p class="sm:text-1xl text-white text-xl">Photography</p>
+            </button>
+            <button class="cursor-pointer hover:bg-pink-700 mr-5 mb-3 rounded-2xl flex items-center bg-pink-500 px-2 pt-1 pb-1.5 transition-all duration-700">
+              <ion-icon class="sm:text-1xl text-white text-xl mr-1" name="musical-notes"></ion-icon>
+              <p class="sm:text-1xl text-white text-xl">Music</p>
+            </button>
+            <button class="cursor-pointer hover:bg-pink-700 sm:w-45 w-42 mr-5 mb-3 rounded-2xl flex items-center bg-pink-500 px-2 pt-1 pb-1.5 sm:w-35 w-30 transition-all duration-700 transition-all duration-700 ">
+              <ion-icon class="sm:text-1xl text-white text-xl mr-1" name="image"></ion-icon>
+              <p class="sm:text-1xl text-white text-xl">Graphics</p>
+            </button>
+            <button class="cursor-pointer hover:bg-pink-700  sm:w-45 w-42 mr-5 mb-3 rounded-2xl flex items-center bg-pink-500  px-2 pt-1 pb-1.5 sm:w-35 w-30 transition-all duration-700">
+              <ion-icon class="sm:text-1xl text-white text-xl mr-1" name="color-palette"></ion-icon>
+              <p class="sm:text-1xl text-white text-xl">Art</p>
+            </button>
+            <button class="cursor-pointer hover:bg-pink-700 sm:w-45 w-42 mr-2 mb-3 rounded-2xl flex items-center bg-pink-500 px-2 pt-1 pb-1.5 sm:w-35 w-30 transition-all duration-700">
+              <ion-icon class="sm:text-1xl text-white text-xl mr-1" name="book"></ion-icon>
+              <p class="sm:text-1xl text-white text-xl">Reading</p>
+            </button>
+            <button class="cursor-pointer hover:bg-pink-700 sm:w-45 w-42 mr-2 mb-3 rounded-2xl flex items-center bg-pink-500 px-2 pt-1 pb-1.5 sm:w-35 w-30 transition-all duration-700">
+              <ion-icon class="sm:text-1xl text-white text-xl mr-1" name="fast-food"></ion-icon>
+              <p class="sm:text-1xl text-white text-xl">Cooking</p>
+            <button class="cursor-pointer hover:bg-pink-700 sm:w-45 w-42 mr-2 mb-3 rounded-2xl flex items-center bg-pink-500 px-2 pt-1 pb-1.5 sm:w-35 w-30 transition-all duration-700">
+              <ion-icon class="sm:text-1xl text-white text-xl mr-1" name="body"></ion-icon>
+              <p class="sm:text-1xl text-white text-xl">Fashion</p>
+            </button>
+            <button class="cursor-pointer hover:bg-pink-700 sm:w-45 w-42 mr-2 mb-3 rounded-2xl flex items-center bg-pink-500 px-2 pt-1 pb-1.5 sm:w-35 w-30 transition-all duration-700">
+              <ion-icon class="sm:text-1xl text-white text-xl mr-1" name="tv"></ion-icon>
+              <p class="sm:text-1xl text-white text-xl">Movies</p>
+            </button>
+            <button class="cursor-pointer hover:bg-pink-700 sm:w-45 w-42 mr-2 mb-3 rounded-2xl flex items-center bg-pink-500 px-2 pt-1 pb-1.5 sm:w-35 w-30 transition-all duration-700">
+              <ion-icon class="sm:text-1xl text-white text-xl mr-1" name="american-football"></ion-icon>
+              <p class="sm:text-1xl text-white text-xl">Sports</p>
+            </button>
+            <button class="cursor-pointer  hover:bg-pink-700 sm:w-45 w-42 mr-2 mb-3 rounded-2xl flex items-center bg-pink-500 px-2 pt-1 pb-1.5 sm:w-35 w-30 transition-all duration-700">
+              <ion-icon class="sm:text-1xl text-white text-xl mr-1" name="book"></ion-icon>
+              <p class="sm:text-1xl text-white text-xl">Poetry</p>
+            </button>
+            <button class="cursor-pointer hover:bg-pink-700 sm:w-45 w-42 mr-2 mb-3 rounded-2xl flex items-center bg-pink-500 px-2 pt-1 pb-1.5 sm:w-35 w-30 transition-all duration-700">
+              <ion-icon class="sm:text-1xl text-white text-xl mr-1" name="cafe"></ion-icon>
+              <p class="sm:text-1xl text-white text-xl">Coffee</p>
+            </button>
+          </div>
+          <form action="" class="relative sm:mt-5 mt-7">
+            <input type="text" class="caret-pink-500 p-1 sm:w-145 w-86 rounded-md border-2 border-gray-200 outline-0">
+            <button class=" cursor-pointer sm:translate-y-[-2.7rem]  translate-y-[-3rem] sm:translate-x-[33.5rem] translate-x-[19rem] p-4 rounded-full flex items-center bg-pink-500 hover:bg-pink-700 hover:font-bold transition-all duration-700" type="submit"> <ion-icon class="sm:text-1xl text-white text-xl" name="add"></ion-icon></button>
+          </form>
+        </div>
+        <div class=" sm:translate-x-150 sm:mt-0 mt-2 sm:absolute translate-x-10">
+          <form action="" class="sm:px-10">
+              <p class="sm:text-3xl sm:mt-15 mb-2.5 text-2xl font-bold">Personality Snapshot</p>
+              <div class="grid grid-cols-2 sm:grid-cols-3 sm:w-90 w-80 text-black">
+                <div class="flex items-center">
+                  <p class="text-xl mr-2">Introvert</p>
+                  <label for="" class="relative flex items-center space-x-2">
+                    <input class="peer cursor-pointer  w-4 h-4 border-2 rounded-full absolute opacity-0 left-[.07rem]" type="checkbox">
+                    <div class=" w-4 h-4 border-2 border-black rounded-full flex items-center justify-center peer-checked:border-pink-600 peer-checked:bg-pink-500 transition-all duration-700"></div>
+                  </label>
+                </div>
+                <div class="flex items-center">
+                  <p class="text-xl mr-2">Extrovert</p>
+                  <label for="" class="relative flex items-center space-x-2">
+                    <input class="peer cursor-pointer  w-4 h-4 border-2 rounded-full absolute opacity-0 left-[.07rem]" type="checkbox">
+                    <div class=" w-4 h-4 border-2 border-black rounded-full flex items-center justify-center peer-checked:border-pink-500 peer-checked:bg-pink-500 transition-all duration-700"></div>
+                  </label>
+                </div>
+                <div class="flex items-center whitespace-nowrap">
+                  <p class="text-xl mr-2">Somewhere in-between</p>
+                  <label for="" class="relative flex items-center space-x-2">
+                    <input class="peer cursor-pointer  w-4 h-4 border-2 rounded-full absolute opacity-0 left-[.07rem]" type="checkbox">
+                    <div class=" w-4 h-4 border-2 border-black rounded-full flex items-center justify-center peer-checked:border-pink-500 peer-checked:bg-pink-500 transition-all duration-700"></div>
+                  </label>
+                </div>
+              </div>
+              <div class="mt-5 sm:mt-5">
+                <p class="text-xl mb-0 font-bold">Your ideal weekend is...</p>
+                <input class="p-2 caret-pink-500 sm:mt-2 mt-0 sm:w-120 w-76 border-gray-500 border-b-2 outline-0" type="text">
+              </div>
+              <div class="mt-5 sm:mt-10">
+                <p class="text-xl mb-0 font-bold">Looking For...</p>
+                <input class="p-2 caret-pink-500 sm:mt-2 mt-0 sm:w-120 w-76 border-gray-500 border-b-2 outline-0" type="text">
+              </div>
+              <div class="mt-5 sm:mt-10">
+                <p class="text-xl mb-0 font-bold">About Me</p>
+                <input class="p-2 caret-pink-500 sm:mt-2 mt-0 sm:w-120 w-76 border-gray-500 border-b-2 outline-0" type="text">
+              </div>
+            <button class="cursor-pointer translate-x-[6rem] sm:translate-x-[10rem] text-white text-xl p-2 rounded-md mt-4 bg-pink-500 hover:bg-pink-700 transition-all duration-700" type="submit"><a href="dashboard.html">Continue</a></button>
+            <p class="text-fade-in sm:translate-x-30 translate-x-18 sm:mt-4 sm:text-[15px] text-[12px] mt-5 ">Already a member? <a class="hover:text-pink-600 transition-all duration-700" href="index.html">Log in</a></p>
+          </form>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>
